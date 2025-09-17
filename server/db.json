@@ -1,0 +1,19 @@
+{
+  "todos": [
+    {
+      "id": "f3e1",
+      "title": "eawdawe",
+      "completed": false
+    },
+    {
+      "id": "e368",
+      "title": "học elearning",
+      "completed": true
+    },
+    {
+      "id": "0f3c",
+      "title": "học react",
+      "completed": false
+    }
+  ]
+}
